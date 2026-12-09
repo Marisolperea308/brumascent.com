@@ -2735,5 +2735,24 @@ window.PERFUMES = [
     nuevo: true,
     masPedido: false
   },
-
+,
+  {
+    num: 212,
+    nombre: "Alien",
+    inspiradoEn: "Alien Eau de Parfum",
+    marca: "Mugler",
+    genero: "mujer",
+    familia: "Floral",
+    tono: "#6b3b91",
+    ocasion: "Día y noche, especialmente otoño/invierno y ocasiones especiales",
+    destacadas: ["Jazmín", "Ámbar blanco", "Madera de cachemira", "Notas amaderadas"],
+    salida: ["Jazmín"],
+    corazon: ["Madera de cachemira"],
+    fondo: ["Ámbar blanco"],
+    descripcion: "Una fragancia floral ambarina intensa y misteriosa. El jazmín luminoso se funde con la calidez envolvente de la madera de cachemira y el ámbar blanco, dejando una estela sensual, elegante e inolvidable.",
+    precio: "",
+    disponible: true,
+    nuevo: true,
+    masPedido: false
+  }
 ];
